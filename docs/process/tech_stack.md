@@ -10,7 +10,7 @@ Currently, our development team has fewer people than components/repositories. I
 
 - [testify](https://github.com/stretchr/testify) or stdlib `testing` package should be used for writing tests. Testify should be used only for `assert` and `require` packages – suites here have some problems with logging and parallel tests. Common setups and teardowns should be implemented with `testing` [subtests](https://golang.org/pkg/testing/#hdr-Subtests_and_Sub_benchmarks).
 - [golangci-lint](https://github.com/golangci/golangci-lint) is used for static code checks.
-- [Docker Compose](https://docs.docker.com/compose/) is used for a local development environment and in CI.
+environment and in CI.
 - [go modules](https://go.dev/ref/mod#introduction) for vendoring.
 - [operator-sdk](https://sdk.operatorframework.io/) for building operators.
 - [kubebuilder](https://github.com/kubernetes-sigs/kubebuilder) as part of operator-sdk for building k8s APIs using CRDs.
